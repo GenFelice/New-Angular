@@ -1,0 +1,20 @@
+<h1>{{title_ho}}</h1>
+<p>home works !</p>
+<app-greeting Messagegreeting='"Messagehome()"'></app-greeting>
+
+    <div class="alert alert-warning d-flex align-items-center" role="alert">
+        <i class="fa-solid fa-triangle-exclamation me-2"></i>
+        <span> This is a home alert!</span>
+      </div>
+
+      <p>{{'Server'}} with ID {{serverid}} is {{getServerStatus()}}</p>
+      
+
+<button class="btn btn-primary" [disabled] = "!allowNewserver">Add Server</button>
+<br><br>
+<h2>{{myfurniture}}</h2>
+<ul>
+    <!-- DIRECTIVES *ngFor-->
+    <li *ngFor ="let furniture of furnitures">{{furniture}}</li>
+</ul>
+WHEN GETTING DATA FROM THE SERVER WE USE THE SERVER
